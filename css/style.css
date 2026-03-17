@@ -1,0 +1,398 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: lab(100% 0.01 -0.01);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar {
+    background-color: #a84fdc;
+    padding: 1em 0;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo a {
+    color: #f1db0f;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 1.5em;
+}
+
+.navbar .nav-links a {
+    color: #220928;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #d8bb12;
+}
+
+/* Hero Section */
+.hero {
+    background: url("../img/hero-image.webp") no-repeat center center/cover;
+    padding: 5em 0;
+    color: #852a75;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* Common Section Spacing */
+.about,
+.menu,
+.contact,
+.testimonials {
+    padding: 3em 0;
+}
+
+.about h1,
+.menu h1,
+.contact h1,
+.testimonials h2 {
+    text-align: center;
+    margin-bottom: 1em;
+    color: #a44195;
+}
+
+/* Testimonials */
+.testimonials {
+    background: #d4c523;
+}
+
+.testimonials .testimonial {
+    margin-bottom: 1.5em;
+    padding: 1em;
+    border-left: 5px solid #9b3c9d;
+    background: #cfb6b6;
+}
+
+.testimonials .testimonial p {
+    font-style: italic;
+}
+
+.testimonials .testimonial span {
+    display: block;
+    margin-top: 0.5em;
+    font-weight: bold;
+    text-align: right;
+    color: #0a0202;
+}
+
+/* Menu Section */
+.menu-section {
+    margin-bottom: 2em;
+}
+
+.menu-section h2 {
+    border-bottom: 2px solid #491375;
+    padding-bottom: 0.5em;
+    margin-bottom: 1em;
+    color: #cdca24;
+}
+
+.menu-section ul {
+    list-style: none;
+}
+
+.menu-section li {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    background: #fff;
+    padding: 1em;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1em;
+}
+
+.menu-section li:last-child {
+    border-bottom: 0;
+}
+
+.menu-section .dish-img {
+    width: 100%;
+   max-width: 150px;
+    height: 10px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 1em;
+    flex-shrink: 0;
+}
+
+.menu-section .details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-section .details .title-row {
+    display: flex;
+    justify-content: space-between;
+    -ms-text-justify: auto;
+}
+
+.menu-section .details p {
+    margin-top: 0.5em;
+}
+
+.menu-section .dish {
+    font-weight: bold;
+    position: fixed;
+}
+
+.menu-section .price {
+    color: #b11d9b;
+    justify-items: center;
+}
+
+
+/* Contact Form */
+.contact-details {
+    margin-bottom: 2em;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.75em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    display: inline-block;
+    background: #a61a8c;
+    color: #fff;
+    border: none;
+    padding: 0.75em 1.5em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #a62574;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+}
+
+footer p {
+    font-size: 0.9em;
+}
+ .hero p {
+    font-size: 1em;
+ }
+
+ .menu-section li {
+    flex-direction: column;
+    align-content:center;
+    justify-content: left;
+    text-align: center;
+    background-color: yellow;
+ }
+
+ .menu-section .dish-img {
+    width: 100%;
+    height:auto;
+    margin-right: 0;
+    margin-bottom: 0.75em;
+ }
+
+ .menu-section price {
+    float: none;
+    display: block;
+    margin-top: 0.5em;
+    justify-content:right;
+ }
+.hero {
+    background: ;
+    padding: 4em 0;
+    color: #c2cd2e;
+    text-align: center;
+    
+}
+
+.hero:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: blur(6px);
+    background: url(../img/background.jpg); no-repeat center center/cover fixed;
+    z-index: -1;
+}
+.about {
+    background-color: rgb(222, 194, 53);
+}
+.about img{
+    justify-content:;
+}
+.menu {
+    background-color: #a84fdc;
+}
+.contact {
+    background-color:#ebd443;
+}
+body{
+font-family: Arial;
+margin:0;
+background:#060505;
+text-align: center;
+}
+
+header{
+background:#a84fdc;
+color:rgb(198, 207, 27);
+display:flex;
+padding:15px 40px;
+}
+
+.menu{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.menu a{
+text-decoration:none;
+color:rgb(229, 208, 16);
+font-weight:bold;
+}
+
+.menu a:hover{
+color:rgb(0, 0, 0);
+}
+
+h2{
+text-align:center;
+margin-top:40px;
+}
+h1{
+    text-align: center;
+}
+.menu-container{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.item{
+background:rgb(254, 249, 249);
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(249, 245, 245, 0.1);
+text-align:center;
+}
+
+.item span{
+display:block;
+margin-top:10px;
+font-weight:bold;
+color:rgb(0, 238, 255);
+font-size:18px;
+}
+.item img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+
+}
+hr{
+    border: 1px solid rgb(197, 178, 178);
+    width: 80%;
+    margin: 40px auto;
+    border: 2px solid #a17777;
+}
+.item{
+    background:#9e8181;
+    width:500px;
+    margin:30px auto;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.item img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:15px 0;
+}
+
+.item h2{
+    font-size:28px;
+    margin-bottom:10px;
+    justify-items: normal;
+}
+
+.item p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+.price{
+    color:#00e5ff;
+    font-size:22px;
+    font-weight:bold;
+}
